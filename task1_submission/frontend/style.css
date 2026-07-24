@@ -1,0 +1,42 @@
+body{
+    height:100vh;
+    background-color: lightgray;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin:0px;
+}
+
+.container{
+    background-color: white;
+    width:450px;
+    border-radius: 12px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+    padding: 20px;
+    object-fit: fill;
+}
+
+button{
+    background-color: blue;
+    color:white;
+    border:none;
+    border-radius: 7px;
+    padding:5px 15px;
+    cursor:pointer;
+    transition-duration: 0.4s;
+}
+
+button:hover{
+    background-color: darkblue;
+}
+
+#imagePreview{
+    display:none;
+    width:200px;
+    height:200px;
+    border:1px solid grey;
+    border-radius: 10px;
+    margin:10px;
+    object-fit: cover;
+}
